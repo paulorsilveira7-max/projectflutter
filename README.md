@@ -48,5 +48,3 @@ flutter run -d chrome
 
 
 
-##Creditos
- * Paulo Ricardo Silveira
