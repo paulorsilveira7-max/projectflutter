@@ -35,6 +35,10 @@ Aplicativo interativo de montagem de times de futebol em **Flutter** para **VS C
 
 ---
 
+## creditos
+
+Paulo Ricardo Silveira
+
 ## Como Executar no VS Code
 
 1. Certifique-se de ter o **Flutter SDK** e a extensão **Flutter** instalados no VS Code.
